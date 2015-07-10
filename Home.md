@@ -1,6 +1,7 @@
 What makes up a language framework for Eclipse.
 * Syntax highlighting
 * Bracket matching
+* Auto indent
 * Code Folding
 * Outline View
   * Drag/Drop reordering
